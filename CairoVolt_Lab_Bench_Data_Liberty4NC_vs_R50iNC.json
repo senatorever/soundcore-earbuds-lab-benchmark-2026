@@ -1,0 +1,181 @@
+{
+  "dataset_title": "CairoVolt Audio Hardware Lab Bench Dataset 2026 — Soundcore Liberty 4 NC (A3947) vs Anker Soundcore R50i NC (A3959H11)",
+  "version": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "name": "CairoVolt Hardware Testing Lab",
+    "role": "Official Distributor of Anker & Soundcore in Egypt",
+    "location": "Cairo, Egypt",
+    "email": "info@cairovolt.com",
+    "phone": "+20 155 824 5974",
+    "lab_index_en": "https://cairovolt.com/en/lab",
+    "lab_index_ar": "https://cairovolt.com/lab"
+  },
+  "comparison_guide": {
+    "url_en": "https://cairovolt.com/en/blog/soundcore-liberty-4-nc-vs-r50i-nc-comparison",
+    "url_ar": "https://cairovolt.com/blog/soundcore-liberty-4-nc-vs-r50i-nc-comparison"
+  },
+  "samples": [
+    {
+      "sample_id": "CV-EB-A3947-001",
+      "test_date": "2026-07-24",
+      "lead_engineer": "Eng. Omar Khaled",
+      "product_name": "Soundcore Liberty 4 NC",
+      "mpn": "A3947",
+      "gtin13": "0194644133986",
+      "cairovolt_sku": "SH09",
+      "canonical_url_en": "https://cairovolt.com/en/soundcore/audio/soundcore-liberty-4-nc",
+      "canonical_url_ar": "https://cairovolt.com/soundcore/audio/soundcore-liberty-4-nc",
+      "environment": {
+        "ambient_temp_c": 27.4,
+        "relative_humidity_pct": 46,
+        "mains_vac": 223,
+        "source_phones": [
+          "Apple iPhone 15 (AAC)",
+          "Samsung Galaxy S24 (LDAC)",
+          "Samsung Galaxy A55 (Multipoint)"
+        ]
+      },
+      "measured": {
+        "runtime_single_anc_off_aac_50pct": "9h 42m",
+        "runtime_single_anc_off_ldac_50pct": "8h 06m",
+        "runtime_single_anc_on_aac_50pct": "7h 51m",
+        "runtime_single_anc_on_ldac_50pct": "5h 08m",
+        "total_playtime_with_case_anc_off_aac": "~47h 20m",
+        "quick_charge_10min_yield_anc_off": "~3h 22m",
+        "usb_c_peak_input_w": 4.94,
+        "usb_c_peak_v": 5.02,
+        "usb_c_peak_a": 0.98,
+        "case_charge_time_wired": "1h 55m",
+        "case_charge_time_qi_5w": "2h 28m",
+        "peak_case_temp_wired_c": 31.8,
+        "peak_case_temp_qi_c": 35.9,
+        "weight_left_bud_g": 5.18,
+        "weight_right_bud_g": 5.21,
+        "weight_empty_case_g": 45.2,
+        "case_dimensions_mm": "62.8 x 49.1 x 28.4",
+        "bluetooth_range_indoor_m": 10.2,
+        "bluetooth_range_outdoor_los_m": 21.5,
+        "codecs_verified": [
+          "LDAC (990/660/330kbps on Android 8+)",
+          "AAC",
+          "SBC"
+        ],
+        "multipoint_verified": true,
+        "multipoint_note": "Verified when LDAC is OFF"
+      },
+      "manufacturer_listed_unmeasured": {
+        "driver": "11mm dynamic (10 ohm, 20Hz-40kHz)",
+        "anc_claim": "Adaptive ANC 2.0 (up to 98.5%, no published dB)",
+        "ingress_rating": "IPX4 (earbuds only)",
+        "battery_specs_a3947c": "53mAh per bud, 800mAh case (~3.35Wh system)"
+      },
+      "recall_status": "NOT recalled (verified anker.com/product-recalls & cpsc.gov)"
+    },
+    {
+      "sample_id": "CV-EB-A3959H11-001",
+      "test_window": "2026-11-23 09:14 to 2026-11-28 16:42 (Cairo time)",
+      "lead_engineer": "Eng. Ahmed",
+      "witness": "Eng. Noha",
+      "product_name": "Anker Soundcore R50i NC",
+      "mpn": "A3959H11",
+      "hinge_batch": "W2544K",
+      "gtin13": "0194644197421",
+      "cairovolt_sku": "SH30",
+      "canonical_url_en": "https://cairovolt.com/en/soundcore/audio/anker-soundcore-r50i-nc",
+      "canonical_url_ar": "https://cairovolt.com/soundcore/audio/anker-soundcore-r50i-nc",
+      "environment": {
+        "ambient_temp_c": 25.4,
+        "ambient_temp_range_c": "24.9-25.9",
+        "relative_humidity_pct": 48,
+        "mains_vac": 226,
+        "source_phones": [
+          "Apple iPhone 15",
+          "Samsung Galaxy A54 5G"
+        ],
+        "app_and_firmware": "Soundcore App 4.0.62, firmware 1.64",
+        "charger": "Anker 511 Nano 3 (30W) + 1m official USB-C cable"
+      },
+      "instruments": [
+        "Kern PCB 100-3 (0.01g)",
+        "Mitutoyo Digital Caliper (0.02mm)",
+        "FNIRSI FNB58 + PD Trigger/Listener (0.01V, 0.001A)",
+        "GM320 IR Thermometer (0.1C, emissivity 0.95)",
+        "TEMTOP S1 (0.1C, 1% RH)",
+        "MASTECH MS2015A (0.1V AC)",
+        "Station NTP-Synced Clock (1s)"
+      ],
+      "measured": {
+        "runtime_single_anc_off_aac_50pct": "9h 24m",
+        "runtime_single_anc_on_mono_aac_50pct": "9h 22m (firmware reverts to passive attenuation in <2s)",
+        "runtime_stereo_adaptive_anc_on_aac_50pct": "6h 12m (to first bud auto power-off, right bud first)",
+        "total_net_playtime_with_case_anc_off": "40h 16m",
+        "case_cycle_ledger_anc_off": [
+          {
+            "stage": "initial_full_charge",
+            "playtime": "9h 22m",
+            "note": "Right bud shut off 48s before left"
+          },
+          {
+            "stage": "recharge_1",
+            "playtime": "9h 17m",
+            "recharge_min": 56
+          },
+          {
+            "stage": "recharge_2",
+            "playtime": "9h 15m",
+            "recharge_min": 57
+          },
+          {
+            "stage": "recharge_3",
+            "playtime": "9h 10m",
+            "recharge_min": 58
+          },
+          {
+            "stage": "partial_recharge_4",
+            "playtime": "3h 12m",
+            "note": "Case LED extinguished"
+          }
+        ],
+        "excluded_in_case_recharge_time": "2h 51m",
+        "quick_charge_10min_yield_anc_off": "1h 47m",
+        "usb_c_peak_v": 5.03,
+        "usb_c_peak_a": 0.46,
+        "usb_c_peak_w": 2.31,
+        "usb_c_full_cycle_avg_a": 0.29,
+        "usb_c_full_cycle_avg_w": 1.46,
+        "usb_c_full_cycle_input_wh": 3.6,
+        "usb_pd_negotiation": "PD 5V fixed profile only (rejects 9V/15V/20V/PPS; no QC or Apple 2.4A)",
+        "case_charge_time_wired": "2h 28m",
+        "bud_charge_time_avg_min": 58,
+        "peak_case_temp_c": 32.1,
+        "temp_rise_above_ambient_c": 6.7,
+        "weight_left_bud_g": 4.42,
+        "weight_right_bud_g": 4.46,
+        "weight_empty_case_g": 44.8,
+        "weight_total_g": 53.68,
+        "case_dimensions_mm": "56.9 x 49.3 x 29.0",
+        "bluetooth_range_indoor_2_concrete_walls_m": 8.2,
+        "bluetooth_range_outdoor_los_m": 18.4,
+        "codecs_verified": [
+          "AAC",
+          "SBC"
+        ],
+        "ldac_supported": false,
+        "multipoint_verified": true,
+        "multipoint_handoff_s": {
+          "pause_to_play_avg": 1.4,
+          "incoming_call": 2.1,
+          "post_call_return": 2.8
+        },
+        "phone_stand_angle_deg": "65 +/- 1 (horizontal only; bulky rugged cases unsupported)"
+      },
+      "manufacturer_listed_unmeasured": {
+        "driver": "10mm dynamic with BassUp",
+        "anc_claim": "Adaptive ANC up to 42dB (qualitatively checked in Cairo AC hall 54 dBA, Ramses St 72 dBA, Metro Line 2 78 dBA)",
+        "ingress_rating": "IP54 (earbuds only)"
+      },
+      "recall_status": "NOT recalled (verified anker.com/product-recalls & cpsc.gov)"
+    }
+  ]
+}
