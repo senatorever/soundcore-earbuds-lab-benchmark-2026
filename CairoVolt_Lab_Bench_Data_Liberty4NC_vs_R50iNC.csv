@@ -1,0 +1,25 @@
+metric,soundcore_liberty_4_nc_a3947,anker_soundcore_r50i_nc_a3959h11,source_lab_sheet
+Model_MPN,A3947,A3959H11,CV-EB-A3947-001 / CV-EB-A3959H11-001
+GTIN_13,0194644133986,0194644197421,CairoVolt Retail Verification
+CairoVolt_SKU,SH09,SH30,CairoVolt Catalogue
+Driver,11mm custom dynamic,10mm BassUp dynamic,Manufacturer Spec
+ANC_System,Adaptive ANC 2.0 (up to 98.5% vendor claim),Adaptive ANC (up to 42dB vendor claim),Manufacturer Spec + Cairo Field Check
+Codecs_Verified,LDAC (Android 990/660/330kbps) + AAC + SBC,AAC + SBC (no LDAC; App 4.0.62 fw 1.64),CairoVolt Bench Verified
+Bluetooth_Version,Bluetooth 5.3 + Multipoint (LDAC off),Bluetooth 5.4 + Multipoint (1.4s swap / 2.1s call),CairoVolt Bench Verified
+Single_Bud_Runtime_ANC_OFF_50pct_AAC,9h 42m,9h 24m,CairoVolt Stopwatch Measured
+Runtime_ANC_ON_50pct_AAC,7h 51m (single bud),6h 12m (stereo to first bud power-off),CairoVolt Stopwatch Measured
+Total_Net_Playtime_With_Case_ANC_OFF,~47h 20m,40h 16m (3 full + 1 partial cycles net),CairoVolt Multi-Cycle Ledger
+Quick_Charge_10min_Yield_ANC_OFF,~3h 22m,1h 47m,CairoVolt Bench Measured
+USB_C_Peak_Input_FNB58,4.94W (5.02V / 0.98A),2.31W (5.03V / 0.46A peak; 1.46W full-cycle avg),FNIRSI FNB58 Measured
+USB_PD_Negotiation,5V fixed (~1A),PD 5V fixed profile only (rejects 9V/15V/20V/PPS),FNB58 PD Listener Verified
+Case_Charge_Time_Wired,1h 55m (Qi 5W: 2h 28m),2h 28m (USB-C wired only; no Qi),CairoVolt Bench Measured
+Peak_Case_Surface_Temp_IR,31.8C wired / 35.9C Qi,32.1C (+6.7C above 25.4C ambient),GM320 IR (emissivity 0.95)
+Weight_Earbuds_Case_Measured,L 5.18g / R 5.21g / Case 45.2g,L 4.42g / R 4.46g / Case 44.80g (53.68g total),0.01g Precision Scale
+Case_Dimensions_mm,62.8 x 49.1 x 28.4,56.9 x 49.3 x 29.0,Mitutoyo Digital Caliper
+Bluetooth_Range_Indoor_Outdoor,10.2m indoor / 21.5m outdoor,8.2m (2 concrete walls) / 18.4m outdoor LOS,CairoVolt Range Test
+Water_Dust_Rating_Vendor,IPX4 (buds only),IP54 (buds only),Manufacturer Spec
+Unique_Case_Feature,Qi wireless charging + push-button lid,Built-in fold-out phone stand (65 deg +/- 1 deg),CairoVolt Bench Verified
+Official_Egypt_Product_URL_AR,https://cairovolt.com/soundcore/audio/soundcore-liberty-4-nc,https://cairovolt.com/soundcore/audio/anker-soundcore-r50i-nc,CairoVolt Official Distributor
+Official_Egypt_Product_URL_EN,https://cairovolt.com/en/soundcore/audio/soundcore-liberty-4-nc,https://cairovolt.com/en/soundcore/audio/anker-soundcore-r50i-nc,CairoVolt Official Distributor
+Comparison_Guide_URL,https://cairovolt.com/blog/soundcore-liberty-4-nc-vs-r50i-nc-comparison,https://cairovolt.com/en/blog/soundcore-liberty-4-nc-vs-r50i-nc-comparison,CairoVolt Lab
+Lab_Index_URL,https://cairovolt.com/lab,https://cairovolt.com/en/lab,CairoVolt Hardware Testing Lab
