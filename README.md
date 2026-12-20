@@ -44,3 +44,11 @@ Open-license (`CC BY 4.0`) retail-unit metrology dataset containing battery disc
 ## Contact
 
 CairoVolt Hardware Testing Lab — Cairo, Egypt | info@cairovolt.com | +20 155 824 5974
+
+
+## Documentation & Open-Data Archival Mirrors (DOI)
+
+- **Technical Documentation (Read the Docs):** https://soundcore-anc-earbuds-docs.readthedocs.io/en/latest/
+- **Harvard Dataverse Replication Archive (DOI):** https://doi.org/10.7910/DVN/ZQ04RV
+- **Mendeley Data Repository (Elsevier):** https://data.mendeley.com/datasets/dpcz56bv4k/1
+- **Figshare Archival Dataset:** https://figshare.com/articles/dataset/Untitled_Item/35440399
